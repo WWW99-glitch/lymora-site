@@ -1,0 +1,8 @@
+@font-face{font-family:U;font-weight:500;src:url(u5.woff2) format("woff2");font-display:swap}@font-face{font-family:U;font-weight:800;src:url(u8.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:#fbf9f6;color:#1b1613;font:500 17px/1.62 U,-apple-system,system-ui,sans-serif}
+header{position:sticky;top:0;background:#fbf9f6f2;border-bottom:1px solid #e9e1d6}header div,main,footer div{max-width:720px;margin:0 auto;padding:0 22px}
+header div{display:flex;align-items:center;justify-content:space-between;height:64px}.l{font-weight:800;font-size:25px;letter-spacing:-.6px;color:#1b1613;text-decoration:none}.h{font-size:15px;color:#6b6158;text-decoration:none;padding:9px 16px;border-radius:99px;background:#f1e9dd}
+main{padding-top:52px;padding-bottom:70px}h1{font-weight:800;font-size:clamp(38px,9vw,54px);line-height:1.04;letter-spacing:-1.4px;margin:0 0 16px}.d{color:#6b6158;font-size:15px;margin:0 0 34px}
+h2{font-weight:800;font-size:25px;line-height:1.2;letter-spacing:-.5px;margin:46px 0 10px}h3{font-weight:800;font-size:18.5px;letter-spacing:-.2px;margin:30px 0 4px}p{margin:0 0 14px}ul{margin:0 0 14px;padding-left:20px}li{margin:0 0 9px}b{font-weight:800}a{color:#96573a;text-underline-offset:3px}
+.c{display:block;background:#f1e9dd;border-radius:22px;padding:20px 22px;margin:26px 0 8px}.c p:last-child{margin:0}
+footer{border-top:1px solid #e9e1d6;color:#6b6158;font-size:15px;padding:34px 0 60px}footer nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0}footer a{color:#1b1613;text-decoration:none}footer p{margin:0}
